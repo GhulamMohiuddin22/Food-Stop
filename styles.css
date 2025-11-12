@@ -1,0 +1,1184 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+}
+
+.navbar {
+  width: 100%;
+  background: #000;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 50px;
+}
+
+.logo img {
+  height: 70px; /* thoda bada logo */
+  width: auto;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4747;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.franchise {
+  background: #000;
+  border: 1px solid white;
+  color: white;
+}
+
+.franchise:hover {
+  background: white;
+  color: black;
+}
+
+.order {
+  background: #ff4747;
+  color: white;
+  border: none;
+  position: relative;
+  padding-right: 45px; /* jagah arrow ke liye */
+}
+
+.order:hover {
+  background: #e03b3b;
+}
+
+/* Circle jahan tu apna arrow icon lagayega */
+.order .arrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff4747;
+  font-weight: bold;
+  font-size: 16px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.slider {
+  position: relative;
+  width: 100%;
+  height: 500px; /* apni image size ke hisaab se */
+  overflow: hidden;
+}
+
+.slider img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: slideShow 12s infinite; /* 3 images × 4s each */
+}
+
+/* image 1 */
+.slider img:nth-child(1) {
+  animation-delay: 0s;
+}
+
+/* image 2 */
+.slider img:nth-child(2) {
+  animation-delay: 4s;
+}
+
+/* image 3 */
+.slider img:nth-child(3) {
+  animation-delay: 8s;
+}
+
+/* animation keyframes */
+@keyframes slideShow {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  30% { opacity: 1; }
+  40% { opacity: 0; }
+  100% { opacity: 0; }
+}
+.welcome {
+  text-align: center;
+  color: white;
+  background-color: black; /* ya tu apni background image bhi laga sakta hai */
+  padding: 80px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.welcome h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.welcome h1 span {
+  font-family: 'Pacifico', cursive; /* special font for Salt'n Pepper */
+  color: #ff4d4d;
+}
+
+.welcome h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #f2f2f2;
+}
+
+.welcome p {
+  font-size: 1.1rem;
+  color: #ddd;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.brands-container {
+  background-color: #000; /* Black section background */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.brands-row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* White image boxes */
+.brand-box {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px; /* same height for all boxes */
+  box-sizing: border-box;
+}
+
+.brand-box img {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* Each brand block = box + button */
+.brand-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1 1 220px; /* responsive layout */
+  gap: 12px;
+}
+
+/* Button Styling */
+.brand-btn {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px; /* oval shape */
+  padding: 8px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.brand-btn:hover {
+  background-color: white;
+  color: black;
+}
+.franchise-section {
+  background-color: #e5e5e5; /* light gray */
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Center headings */
+.franchise-header {
+  text-align: center;
+  max-width: 700px;
+}
+
+.franchise-header h1 {
+  font-size: 42px;
+  font-weight: 800;
+  color: #000;
+}
+
+.franchise-header h2 {
+  font-size: 22px;
+  color: #333;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.franchise-header p {
+  font-size: 16px;
+  color: #444;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+/* Row: left text + right image */
+/* Make sure background covers whole width */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000; /* fallback color */
+}
+
+/* Franchise section layout */
+.franchise-row {
+  background-color: #e5e5e5; /* gray bg */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 60px 80px; /* more space for breathing */
+  gap: 60px; /* gap between image & text */
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Image styling (left side) */
+.franchise-image {
+  flex: 1 1 350px;
+  display: flex;
+  justify-content: flex-end; /* image thoda center se chipka nahi lage */
+}
+
+.franchise-image img {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Text styling (right side) */
+.location-info {
+  flex: 1 1 400px;
+  color: #000;
+  text-align: left;
+}
+
+/* Location title */
+.location-info h3 {
+  font-size: 22px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.brand {
+  font-weight: 700;
+  font-family: 'Poppins', sans-serif;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Paragraph styling */
+.location-info p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Button */
+.direction-btn {
+  margin-top: 25px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn .circle {
+  width: 28px;
+  height: 28px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.direction-btn .circle i {
+  color: red;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+  border-color: black;
+}
+/* Franchise Section Layout */
+.franchise-row {
+  background-color: #e5e5e5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 100px 100px;
+  gap: 80px;
+}
+
+/* Reverse row for text left, image right */
+.franchise-row.reverse {
+  flex-direction: row;
+}
+
+/* Text Content */
+.franchise-content {
+  flex: 1 1 400px;
+  color: #000;
+}
+
+.franchise-content h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.brand {
+  font-weight: bold;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px; /* icon jagah */
+}
+
+/* Paragraph Styling */
+.franchise-content p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Button Styling */
+.direction-btn {
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+  border-color: black;
+}
+
+/* Circle for Arrow */
+.direction-btn .circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn .circle i {
+  color: red; /* arrow ka color red */
+}
+
+/* Image */
+.franchise-image img {
+  width: 480px;
+  height: auto;
+  border-radius: 10px;
+}
+/* Heading section (gray) */
+.express-heading {
+  background-color: #e5e5e5;
+  text-align: center;
+  padding: 40px 0 30px;
+}
+
+.express-heading h1 {
+  font-size: 42px;
+  font-weight: 800;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+}
+
+.express-heading h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #333;
+  margin-top: 8px;
+}
+
+/* Black section */
+.express-section {
+  background-color: #000;
+  padding: 60px 50px;
+}
+
+.express-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.express-box {
+  background-color: #fff;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.express-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.express-info {
+  margin-top: 15px;
+}
+
+.express-info h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.express-info p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Direction Button */
+.direction-btn {
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.direction-btn .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn .circle i {
+  color: red; /* Arrow icon color */
+}
+.express-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.express-box {
+  background-color: #fff;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.express-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.express-info {
+  margin-top: 15px;
+}
+
+.express-info h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.express-info p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Direction Button */
+.direction-btn {
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.direction-btn .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn .circle i {
+  color: red; /* Arrow icon color */
+}
+.express-row {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.express-box {
+  background-color: #fff;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.express-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.express-info {
+  margin-top: 15px;
+}
+
+.express-info h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.express-info p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Direction Button */
+.direction-btn {
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.direction-btn .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn .circle i {
+  color: red; /* Arrow icon color */
+}
+/* Centered Section */
+.express-center-section {
+  background-color: #000; /* same black as above */
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.express-center-box {
+  background-color: #fff;
+  border-radius: 12px;
+  display: inline-block; /* center block */
+  padding: 25px;
+  width: 320px;
+  box-sizing: border-box;
+}
+
+.express-center-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Info same styling as before */
+.express-info {
+  margin-top: 15px;
+}
+
+.express-info h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.city {
+  color: red;
+  font-weight: bold;
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.express-info p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Direction Button */
+.direction-btn {
+  margin-top: 15px;
+  background-color: black;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.direction-btn .circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn .circle i {
+  color: red; /* Arrow icon color */
+}
+/* Village Section */
+.village-section {
+  background-color: #2e2e2e; /* dark gray background */
+  padding: 80px 60px;
+  color: white;
+}
+
+.village-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Left Image */
+.village-img img {
+  width: 480px;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Right Content */
+.village-info {
+  max-width: 500px;
+}
+
+.village-info .brand {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-family: "Poppins", sans-serif;
+}
+
+.village-info h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 10px 0 20px;
+}
+
+.village-info .city {
+  color: red;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.village-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+.icon-space {
+  display: inline-block;
+  width: 20px;
+}
+
+/* Direction Button — Light Green Theme */
+.direction-btn-green {
+  margin-top: 20px;
+  background-color: #90ee90; /* light green */
+  color: black;
+  border: 2px solid white;
+  padding: 10px 25px;
+  border-radius: 30px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.direction-btn-green:hover {
+  background-color: white;
+  color: #2e2e2e;
+}
+
+.direction-btn-green .circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.direction-btn-green .circle i {
+  color: #32cd32; /* green arrow */
+  font-size: 16px;
+}
+/* Express Franchises Section */
+.express-section {
+  background-color: #000;
+  color: white;
+  padding: 80px 50px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.express-header h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.express-header h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #ccc;
+  margin-bottom: 60px;
+}
+
+/* Grid Layout (3 boxes per row) */
+.express-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center;
+}
+
+/* Responsive adjustment for smaller screens */
+@media (max-width: 900px) {
+  .express-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .express-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Box Style */
+.express-box {
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  padding: 35px 20px 30px;
+  width: 290px;
+  position: relative;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.express-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Small clean circular image */
+.express-img {
+  padding: 3px;
+  width: 5px;
+  height: 3px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Text Styling */
+.express-box h3 {
+  color: red;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.express-box h4 {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.express-box p {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.4;
+}
+.footer-section {
+  background: url("images/r50.webp") no-repeat center center/cover;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-overlay {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 70px 60px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Left Section */
+.footer-left {
+  flex: 1 1 350px;
+  max-width: 400px;
+}
+
+.footer-logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.footer-left p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #ff2b2b;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 5px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Middle Section */
+.footer-links-section {
+  flex: 1 1 200px;
+}
+
+.footer-links-section h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #ff2b2b;
+}
+
+.footer-links-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links-section ul li {
+  margin: 8px 0;
+}
+
+.footer-links-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links-section ul li a:hover {
+  color: white;
+}
+
+/* Right Section */
+.footer-contact {
+  flex: 1 1 300px;
+}
+
+.footer-contact h3 {
+  font-size: 18px;
+  color: #ff2b2b;
+  margin-bottom: 15px;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 12px;
+}
+
+/* Follow Us Heading */
+.follow-heading {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #ff2b2b;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-circle {
+  background-color: #ff2b2b;
+  color: white;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-circle:hover {
+  background-color: white;
+  color: #ff2b2b;
+}
+
+/* App Store Buttons (stacked) */
+.store-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.store-icons img {
+  width: 140px;
+}
+
+/* Bottom Line */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 40px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+}
